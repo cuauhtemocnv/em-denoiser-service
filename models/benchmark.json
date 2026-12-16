@@ -1,0 +1,82 @@
+{
+  "machine": {
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "threads": 1
+  },
+  "quality": {
+    "mean of 3 frames": {
+      "psnr": 17.4738,
+      "ssim": 0.2074,
+      "iou": 0.8817
+    },
+    "median of 3 frames": {
+      "psnr": 19.4863,
+      "ssim": 0.2819,
+      "iou": 0.8727
+    },
+    "original fp32": {
+      "psnr": 18.6865,
+      "ssim": 0.9133,
+      "iou": 0.8834
+    },
+    "original int8": {
+      "psnr": 18.679,
+      "ssim": 0.915,
+      "iou": 0.8848
+    },
+    "unet fp32": {
+      "psnr": 23.7343,
+      "ssim": 0.9202,
+      "iou": 0.9471
+    },
+    "unet int8": {
+      "psnr": 23.726,
+      "ssim": 0.8809,
+      "iou": 0.9471
+    }
+  },
+  "size_kb": {
+    "original fp32": 207.6,
+    "original int8": 61.2,
+    "unet fp32": 2702.3,
+    "unet int8": 727.0
+  },
+  "latency_ms": {
+    "128x128": {
+      "original fp32": {
+        "p50": 1.61,
+        "p95": 2.0
+      },
+      "original int8": {
+        "p50": 1.57,
+        "p95": 2.08
+      },
+      "unet fp32": {
+        "p50": 10.83,
+        "p95": 13.14
+      },
+      "unet int8": {
+        "p50": 7.44,
+        "p95": 9.37
+      }
+    },
+    "512x512": {
+      "original fp32": {
+        "p50": 26.91,
+        "p95": 29.67
+      },
+      "original int8": {
+        "p50": 26.96,
+        "p95": 29.18
+      },
+      "unet fp32": {
+        "p50": 181.46,
+        "p95": 191.89
+      },
+      "unet int8": {
+        "p50": 124.96,
+        "p95": 133.91
+      }
+    }
+  }
+}
